@@ -4,5 +4,7 @@ Welcome to the Restaurant wiki!
            navbar-toggle -> which is responsible for the expanding the small menu bar which appears in mobile.
            class collapse -> present inside bootstrap javascript
 
+***
+
 
 
